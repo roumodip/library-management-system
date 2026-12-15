@@ -1,0 +1,5 @@
+/build/
+/library.log*
+/.idea/
+/.vscode/
+*.iml
